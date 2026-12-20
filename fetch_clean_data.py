@@ -7,6 +7,7 @@ url = f"https://{base_domain}/spreadsheets/d/{SHEET_ID}/export?format=csv"
 
 print("Fetching live data from:", url)
 df = pd.read_csv(url)
+df = df.iloc[:, :9]
 
 # 2. Clean Column Names (Power BI ki easy ga undadaniki)
 df.columns = [
