@@ -28,5 +28,5 @@ An end-to-end **Real-Time Data Analytics Project** that captures survey response
 
 ---
 
-## ✍️ Author
+
 ###       Prepared By : Karthik Danthinada
