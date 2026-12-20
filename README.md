@@ -28,4 +28,4 @@ An end-to-end **Real-Time Data Analytics Project** that captures survey response
 
 ---
  
-<h3 align='center'>Prepared By : Karthik Danthinada</h3>
+<h3 align='center'>🪶 Prepared By : Karthik Danthinada</h3>
