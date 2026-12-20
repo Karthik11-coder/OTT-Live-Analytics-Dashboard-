@@ -5,7 +5,7 @@ An end-to-end **Real-Time Data Analytics Project** that captures survey response
 ---
 
 ## 🚀 Live Interactive Dashboard
-* **Live Web App (Streamlit):** *(Paste your Streamlit URL here after deployment)*
+* **Live Web App (Streamlit):** [View Live Dashboard](https://ott-live-analytics-karthik.streamlit.app/)
 * **Power BI File:** `OTT_Live_Dashboard.pbix` (Included in this repository)
 
 ---
