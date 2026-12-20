@@ -27,7 +27,5 @@ An end-to-end **Real-Time Data Analytics Project** that captures survey response
 5. **Theatre vs. OTT Viewing Preference** with dynamic **City-level filtering**
 
 ---
-
-<p align='center'><b>Prepared By : Karthik Danthinada</b></p>
  
-<h4 align='center'>Prepared By : Karthik Danthinada</h4>
+<h3 align='center'>Prepared By : Karthik Danthinada</h3>
