@@ -25,3 +25,8 @@ An end-to-end **Real-Time Data Analytics Project** that captures survey response
 3. **Favorite Movie Genre Distribution**
 4. **Viewer Segmentation by Age Group** (Casual vs. Regular vs. Binge Watchers)
 5. **Theatre vs. OTT Viewing Preference** with dynamic **City-level filtering**
+
+---
+
+## ✍️ Author
+#### * Prepared By : Karthik Danthinada
