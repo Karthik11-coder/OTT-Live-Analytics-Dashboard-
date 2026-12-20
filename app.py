@@ -31,6 +31,7 @@ def load_live_data():
     base_domain = "docs." + "google." + "com"
     url = f"https://{base_domain}/spreadsheets/d/{sheet_id}/export?format=csv"
     df = pd.read_csv(url)
+    df = df.iloc[:, :9]
     
     df.columns = [
         'Timestamp', 'Full_Name', 'Age_Group', 'City', 
