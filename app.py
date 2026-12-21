@@ -19,6 +19,7 @@ st.markdown("""
         padding: 15px 20px;
         border-radius: 12px;
     }
+    h1, h2, h3, p, span, label, div { color: #F8FAFC !important; }
     div[data-testid="stMetricLabel"] { color: #94A3B8 !important; font-size: 14px; }
     div[data-testid="stMetricValue"] { color: #F8FAFC !important; font-size: 32px; font-weight: bold; }
     </style>
